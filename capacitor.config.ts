@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.papayacity.drivinggame',
-  appName: 'Papaya City',
+  appName: 'STREET VENTURA',
   webDir: 'dist',
   bundledWebRuntime: false,
   android: {
